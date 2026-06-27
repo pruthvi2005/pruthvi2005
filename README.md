@@ -1,5 +1,10 @@
 # 💫 About Me:
-I'm currently a student looking for an internship <br>I'm looking to collaborate on an AI project and a medical project <br>I'm currently learning AI and ML<br><br>
+• Final-year AI & ML Engineering student.<br>
+• Aspiring Software Engineer with a passion for backend development, full-stack development, and AI-powered applications.<br>
+• Currently building real-world applications using Python, FastAPI, Flask, React.js, SQL, MongoDB, and Machine Learning.<br>
+• Experienced in developing projects such as Employee Retention Predictor, Demand Forecasting System, Mental Health Portal, and Cancer Risk Prediction System.<br>
+• Currently learning Docker, Cloud Technologies, and scalable backend development.<br>
+• Open to Software Engineer, Python Developer, Backend Developer, and Full-Stack Developer opportunities.
 
 
 ## 🌐 Socials:
