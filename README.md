@@ -8,7 +8,7 @@
 
 
 ## 🌐 Socials:
-[![Portfolio](https://shields.io)](https://pruthvi-reddy-portfolio.vercel.app/) [![LinkedIn](https://shields.io)](https://www.linkedin.com/in/pruthvireddy-ai/) [![X](https://shields.io)](https://x.com/pruthvi_2005) [![Instagram](https://shields.io)](https://www.instagram.com/pruthvi_reddy_31) [![Email](https://shields.io)](mailto:pruthvireddy618@gmail.com)
+[![Portfolio](https://shields.io)](https://vercel.app) [![LinkedIn](https://shields.io)](https://linkedin.com) [![X](https://shields.io)](https://x.com) [![Instagram](https://shields.io)](https://instagram.com) [![Email](https://shields.io)](mailto:pruthvireddy618@gmail.com)
 
 
 # 💻 Tech Stack:
